@@ -1,0 +1,9 @@
+Package: com.zaka.nokey
+Name: ZakaNoKey (NAPO ESP no-key)
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Bo qua man hinh nhap key cua NAPO-ESP-FF-DS
+Maintainer: Zaka
+Author: Zaka
+Section: Tweaks
+Depends: mobilesubstrate
