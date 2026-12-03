@@ -1,2 +1,0 @@
-# Bypass-Napo
-No Key
